@@ -40,12 +40,16 @@ transition:all 0.2s ease;
 
 스크롤 방향에 따라 Header를 동적으로 노출/숨김 처리하여, 콘텐츠 집중도를 유지하면서도 탐색 접근성을 확보했습니다.
 
+<img width="2539" height="75" alt="image" src="https://github.com/user-attachments/assets/8f7103f2-8f61-4264-a338-95a49981486a" />
+
 ### Hero
 
 Three.js 기반 3D 배경을 구현하여 브랜드 키워드인 **\'유연함\'을 시각화**했습니다.
 정적 콘텐츠가 아닌, **첫 인상 자체를 경험으로 설계**했습니다.
 
 디바이스 성능을 고려하여 프레임, 해상도, Geometry 수를 제어해 렌더링 비용을 최적화했습니다.
+
+<img width="2539" height="1270" alt="image" src="https://github.com/user-attachments/assets/ddbe2b20-baa9-47ed-86f8-d98ebac9e975" />
 
 ### Vision
 
@@ -54,6 +58,8 @@ AI 기반 이미지 생성과 키워드 구조화를 통해
 
 사전 제공 자료가 없는 상황에서 기업 분석을 기반으로 콘텐츠를 직접 설계했으며,
 스크롤 기반 Fade In 인터랙션을 적용해 정보 전달 흐름과 사용자 경험을 개선했습니다.
+
+<img width="1278" height="1040" alt="image" src="https://github.com/user-attachments/assets/9106cf26-d5b3-4658-8990-caac0905421a" />
 
 ### History
 
@@ -66,6 +72,8 @@ AI 기반 이미지 생성과 키워드 구조화를 통해
 Flip, Rapid Flip, 네비게이션 기능을 포함합니다.
 애니메이션 동기화를 위해 flushSync를 사용했습니다.
 
+<img width="2241" height="1109" alt="image" src="https://github.com/user-attachments/assets/b3885726-5d0f-4ea5-9d7d-f56a7d25b9ad" />
+
 ### Award
 
 Grid 기반 레이아웃 + 반응형 페이지네이션을 적용하여  
@@ -74,12 +82,16 @@ Grid 기반 레이아웃 + 반응형 페이지네이션을 적용하여
 기존 특허증 디자인과의 이질감을 해소하기 위해 카드 UI로 재구성하고,
 Hover 인터랙션을 통해 가독성과 탐색성을 개선했습니다.
 
+<img width="2243" height="1113" alt="image" src="https://github.com/user-attachments/assets/20d7069d-7b4c-49e1-afce-d588671997d7" />
+
 ### Patent
 
 특허증 데이터 나열이 아닌  
 **UI 일관성을 유지하는 방향으로 재디자인**을 수행했습니다.
 
 카드 UI 구조와 Hover 인터랙션을 적용해 정보 전달력과 시각적 통일성을 동시에 확보했습니다.
+
+<img width="2243" height="1111" alt="image" src="https://github.com/user-attachments/assets/ba844a7c-27b2-4dbd-af2a-efc1256729e3" />
 
 ### Location
 
@@ -88,16 +100,23 @@ Naver Map API + Open Street Map Fallback 구조로
 
 Map Marker와 Info Window를 통해 위치 정보를 명확히 제공하며, API 장애 시에 Open Street API로 전환하여 서비스가 유지되도록 안정성을 확보했습니다.
 
+<img width="2540" height="1078" alt="image" src="https://github.com/user-attachments/assets/850863ad-8cd7-463d-9770-e2502be46df0" />
+
 ### Footer
 
 브랜드 컬러를 기반으로 한 **정보 신뢰 영역**을 구현했습니다.
 
 전화번호 및 팩스에 링크를 적용해 모바일 환경에서 즉시 액션이 가능하도록 접근성을 개선했습니다.
 
+<img width="2244" height="304" alt="image" src="https://github.com/user-attachments/assets/fd4350d4-c62f-48ad-9f63-902e3d749521" />
+
 ### Privacy Policy
 
 Google Analytics 적용을 위한 법적 요구사항을 충족하며  
 **실서비스 기준 컴플라이언스 대응**을 반영했습니다.
+
+<img width="2243" height="1111" alt="image" src="https://github.com/user-attachments/assets/c35f20bf-d47c-4ad7-91f9-336178cb89ad" />
+
 
 ## 🫂 TEAM
 
