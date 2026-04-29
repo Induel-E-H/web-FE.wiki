@@ -30,7 +30,7 @@
 | P1 (최우선)       | 즉각 수정해야 할 중대한 문제로, 배포 시점 전에 반드시 해결되어야 합니다.                      | P1) 이 부분은 비즈니스 로직이 잘못 구현되었습니다. 수정하지 않으면 심각한 버그가 발생할 수 있습니다. |
 
 ## 🗣️ PR 발표
-<img width="1920" height="1032" alt="PR 발표" src="https://github.com/user-attachments/assets/f2bb2c3f-b401-4fd9-9400-3d198d55d94f" />
+<img width="896" height="482" alt="PR 발표" src="https://github.com/user-attachments/assets/6a1f1235-e6d1-4685-a8db-0b7fe1045991" />
 
 대규모 변경에 대한 이해도를 높이기 위해 PR 발표 프로세스를 운영합니다.
 
