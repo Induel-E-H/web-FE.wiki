@@ -30,8 +30,6 @@
 | P1 (최우선)       | 즉각 수정해야 할 중대한 문제로, 배포 시점 전에 반드시 해결되어야 합니다.                      | P1) 이 부분은 비즈니스 로직이 잘못 구현되었습니다. 수정하지 않으면 심각한 버그가 발생할 수 있습니다. |
 
 ## 🗣️ PR 발표
-<img width="896" height="482" alt="PR 발표" src="https://github.com/user-attachments/assets/6a1f1235-e6d1-4685-a8db-0b7fe1045991" />
-
 대규모 변경에 대한 이해도를 높이기 위해 PR 발표 프로세스를 운영합니다.
 
 - [네이버 D2 Github Actions를 이용한 코드 리뷰 문화 개선기](https://d2.naver.com/helloworld/8149881)
@@ -53,3 +51,5 @@
 - 구현 과정에서 발생한 이슈 및 해결 방법
 
 단순 코드 리뷰를 넘어 **지식 공유 및 팀 전체 이해도 향상**을 목표로 발표를 진행합니다.
+
+<img width="896" height="482" alt="PR 발표" src="https://github.com/user-attachments/assets/6a1f1235-e6d1-4685-a8db-0b7fe1045991" />
