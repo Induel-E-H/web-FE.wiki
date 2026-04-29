@@ -76,4 +76,6 @@ Storybook은 독립적으로 컴포넌트를 개발하고 테스트할 수 있�
 또한, 팀원들은 각자 Fork Repository로 작업을 진행하기 때문에 Pull Request를 통해 코드 리뷰를 진행하는데, Storybook과 Chromatic을 사용하면 UI 변경 사항에 대한 시각적 검증이 가능하기 때문에 코드 리뷰 과정에서 UI 변경으로 인한 버그를 사전에 발견할 수 있기 때문이다.  
 Storybook을 사용하여 컴포넌트 단위로 UI를 개발하면, 팀 내에서 일관된 UI 컴포넌트를 개발할 수 있고, 유지보수성을 향상시킬 수 있기 때문에 Storybook과 Chromatic을 사용하기로 결정했다. 기능 구현이 초점이 되는 외주 작업에서 Storybook은 필수적이라 판단했기에 도입했다.
 
+<img width="896" height="448" alt="storybook" src="https://github.com/user-attachments/assets/3e72ebb3-0437-4389-a72d-309764ff51fd" />
+
 <img width="896" height="426" alt="chromatic" src="https://github.com/user-attachments/assets/2dc6af26-e0b8-4050-b7ac-98570e5662a7" />
