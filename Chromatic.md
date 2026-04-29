@@ -1,5 +1,7 @@
 # 👀 Chromatic & Storybook 기반 시각 회귀 테스트
 
+<img width="896" height="426" alt="image" src="https://github.com/user-attachments/assets/367638aa-345c-40f9-af80-c9180938ad10" />
+
 본 프로젝트는 UI 변경으로 인한 의도치 않은 시각적 결함을 방지하기 위해
 **컴포넌트 단위 시각 회귀 테스트 체계**를 구축했습니다.
 
