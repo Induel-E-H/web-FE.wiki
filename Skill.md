@@ -5,9 +5,10 @@
 UI 구성 요소가 단순 정적 구조가 아닌 상태 기반 인터랙션 중심이기 때문에 컴포넌트 단위 상태 관리가 가능한 **REACT**를 채택했다.  
 프로젝트 규모가 클 경우 타입 안정성이 필수적이라 판단했다. 런타임 타입 오류를 사전에 차단하고 유지보수성을 확보하기 위해 **TYPESCRIPT**를 도입했다.  
 
-
 빌드 도구로는 Vite를 선택했다. Vite는 개발 환경에서 번들링 없이 ESM 기반으로 동작하여 초기 구동 속도와 변경 반영 속도가 빠르며, 프로덕션 빌드 시에는 Rollup을 활용해 최적화된 번들링을 제공한다.  
 또한, Vite는 React와 Typescript를 기본적으로 지원하여 설정이 간편하고, 개발 경험을 향상시킬 수 있기 때문에 Vite를 선택했다.
+
+<img width="333" height="231" alt="image" src="https://github.com/user-attachments/assets/44c97979-160a-45c4-bdc5-cecf5a7531fd" />
 
 ## Three.js
 
