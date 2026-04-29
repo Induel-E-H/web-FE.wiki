@@ -1,4 +1,5 @@
 # ✅ 테스트 자동화
+<img width="899" height="438" alt="image" src="https://github.com/user-attachments/assets/fa853ceb-65da-459e-9d82-ee15de16642a" />
 
 ## 테스트 CI
 
