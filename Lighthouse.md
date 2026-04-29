@@ -1,4 +1,5 @@
 # 🟢 Lighthouse 자동화
+<img width="694" height="843" alt="image" src="https://github.com/user-attachments/assets/bec0c7ef-f595-4b40-8534-af0b15a68eca" />
 
 ## Lighthouse CI
 
