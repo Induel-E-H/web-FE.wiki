@@ -40,6 +40,8 @@ Wave Tube 렌더링 로직에서 디바이스 성능에 따라 Geometry 복잡�
   - 개별 Mesh가 아닌 Group 레벨에서 회전 처리
   - transform 연산 최소화 및 scene graph 비용 절감
 
+<img width="373" height="680" alt="image" src="https://github.com/user-attachments/assets/80492481-775c-4630-8d18-3ca1ee2f7344" />
+
 ## Image Optimization
 
 이미지 최적화는 네트워크 비용과 렌더링 성능에 직접적인 영향을 주는 영역이기에 파일 압축과 확장자 변경에집중했습니다.
@@ -58,6 +60,8 @@ Wave Tube 렌더링 로직에서 디바이스 성능에 따라 Geometry 복잡�
 클라이언트로 전달 받은 이미지 중 화질 저하 및 초점이 안 맞는 이미지를 직접 검수하여 제거하여 클라이언트의 만족도를 향상시켰습니다.
 
 이미지 용량이 과도하여 History 위젯의 책 컴포넌트에서 Flip 애니메이션 수행 시 렌더링 지연이 발생했고, 이로 인해 오류처럼 보이는 블로킹 현상이 나타났습니다. 이미지 용량을 최적화한 결과, rapid flip 상황에서도 지연 없이 자연스럽고 부드러운 애니메이션이 동작하도록 개선되었습니다.
+
+<img width="896" height="610" alt="network" src="https://github.com/user-attachments/assets/2462cba6-f88f-406c-af4a-c4f2330d3551" />
 
 ## LightHouse
 
@@ -84,6 +88,8 @@ Google Lighthouse 기준으로 전반적인 품질 최적화를 진행했습니�
   heading hierarchy 정규화
   Open Graph 및 메타 태그 최적화를 진행하여 SEO 점수를 확보했습니다.
 
+<img width="747" height="919" alt="image" src="https://github.com/user-attachments/assets/e252b482-23f9-40d6-8420-db682e8f7b46" />
+
 ## Accessibility
 
 단순 Lighthouse 점수 확보가 아닌, 실제 사용자 환경(스크린 리더, 키보드 네비게이션)을 기준으로 접근성을 개선했습니다.
@@ -97,6 +103,8 @@ Google Lighthouse 기준으로 전반적인 품질 최적화를 진행했습니�
 - 스크린 리더 보조 텍스트 처리
   - sr-only 클래스 활용
   - 예: `1/8` -> "현재 페이지 1, 전체 페이지 8"로 해석 가능하도록 개선
+
+<img width="449" height="613" alt="image" src="https://github.com/user-attachments/assets/efb00e7c-a053-4797-85d3-4219e6636318" />
 
 ## Storybook
 
@@ -112,15 +120,24 @@ Google Lighthouse 기준으로 전반적인 품질 최적화를 진행했습니�
 
 컴포넌트 단위 테스트 및 검증 속도를 향상할 수 있었습니다.
 
+<img width="896" height="448" alt="storybook" src="https://github.com/user-attachments/assets/3e72ebb3-0437-4389-a72d-309764ff51fd" />
+
 ## Observability
 
 사용자 행동 데이터 기반 개선을 위해 Google Analytics와 Google Search Console을 도입했습니다.
 
 유입 경로, 사용자 행동 패턴, 페이지별 이탈률 및 유지율 측정을 통해 데이터 기반의 웹 페이지 개선을 실시할 수 있는 환경을 구축했습니다.
 
+<img width="896" height="396" alt="analytics" src="https://github.com/user-attachments/assets/60e7a5f9-c3d9-4e43-9c2e-68f3d2c3fa1f" />
+<img width="896" height="387" alt="search" src="https://github.com/user-attachments/assets/ead35a25-a77a-4109-8a74-1784a28cfda7" />
+
 ## 지도 안정성
 
 Naver 지도 API가 오류가 발생할 경우 사용자들의 경험이 낮아질 것을 대비하여 Naver 지도 API에서 오류 발생시 Open Street API로 fallback 되도록 구현하여 지도 기능의 가용성을 확보했습니다.
+
+<img width="896" height="571" alt="open street map" src="https://github.com/user-attachments/assets/3a5c8b25-b14f-4b8a-824e-14f4bb8ebc11" />
+<img width="896" height="569" alt="naver map" src="https://github.com/user-attachments/assets/1bf8c8a5-58b6-47d5-915d-2fdd4554b272" />
+
 
 ## 테스트 커버리지 향상
 
@@ -142,3 +159,5 @@ Naver 지도 API가 오류가 발생할 경우 사용자들의 경험이 낮아�
   실제로 실행된 라인 기준 커버리지
   - 기준: Statements와 유사하지만 "라인 기준"
   - 주의: statement가 한 줄에 있을 경우 Lines가 더 낮거나 높을 수 있음
+
+<img width="841" height="251" alt="image" src="https://github.com/user-attachments/assets/b8dc921d-4aa0-4e1e-94ed-24614f9e67c9" />
