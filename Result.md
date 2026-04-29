@@ -1,0 +1,144 @@
+# 📈 결과
+
+## Device Optimization
+
+Three.js 특성상 렌더링 비용이 높고 번들 사이즈가 크기 때문에 디바이스 성능에 따른 최적화 전략을 적용했습니다.
+
+모바일 환경에서는 GPU 및 CPU 성능이 제한적이기 때문에 다음과 같은 방식으로 렌더링 부하를 제어했습니다.
+
+- 데스크탑 해상도의 디바이스에서는 60FPS, 모바일 해상도에서의 디바이스에서는 30FPS로 제한을 둬서 렌더링 부하 감소
+- anti-aliasing 비율을 축소하여 GPU 연산 비용 최소화
+
+초기 렌더링 지연으로 인해 배경이 비어 보이는 UX 문제를 해결하기 위해
+
+- Three.js 렌더링 결과를 기반으로 정적 배경 이미지(프리렌더링 결과)를 별도로 제공
+- 초기에는 해당 이미지를 fallback으로 표시
+- Three.js 코드를 lazy loading하여 자연스럽게 대체
+
+이를 통해 저사양 환경에서도 UX 단절 없이 점진적 렌더링을 구현했습니다.
+
+### Geometry 및 렌더링 레벨 최적화
+
+Wave Tube 렌더링 로직에서 디바이스 성능에 따라 Geometry 복잡도와 GPU 부하를 제어했습니다.
+
+- Geometry Complexity 축소 (모바일 대응)
+  - Tube 개수: 30 → 20
+  - Radial Segments: 12 → 8
+  - Height Segments: 80 → 60
+  - vertex 수 감소로 GPU 연산 비용 절감
+- Material 공유를 통한 Draw Call 최소화
+  - 모든 Tube Mesh가 하나의 MeshStandardMaterial을 공유
+  - GPU State 변경 감소 및 렌더링 효율 향상
+- BufferAttribute 기반 데이터 캐싱
+  - 초기 vertex 좌표(Y, Z)를 Float32Array로 캐싱
+  - 애니메이션 시 반복적인 getter 호출 제거
+  - CPU 연산 비용 및 GC 부담 감소
+- 저수준 데이터 접근 최적화
+  - BufferAttribute를 직접 참조하여 불필요한 abstraction 제거
+  - 메모리 접근 및 연산 성능 개선
+- Group 단위 Transform 적용
+  - 개별 Mesh가 아닌 Group 레벨에서 회전 처리
+  - transform 연산 최소화 및 scene graph 비용 절감
+
+## Image Optimization
+
+이미지 최적화는 네트워크 비용과 렌더링 성능에 직접적인 영향을 주는 영역이기에 파일 압축과 확장자 변경에집중했습니다.
+
+- 원본 이미지: 약 1,650장 / 총 45.6GB
+- 최적화 결괴: 총 78MB (약 99.83% 감소)
+
+적용 전략
+
+- Webp 포맷으로 일괄 변환
+- 불필요한 이미지(흔들림, 중복 등) 제거
+- 용도 기반 용량 정책 적용
+  - 썸네일: 200KB 이하
+  - 디테일 이미지: 400KB 이하
+
+클라이언트로 전달 받은 이미지 중 화질 저하 및 초점이 안 맞는 이미지를 직접 검수하여 제거하여 클라이언트의 만족도를 향상시켰습니다.
+
+이미지 용량이 과도하여 History 위젯의 책 컴포넌트에서 Flip 애니메이션 수행 시 렌더링 지연이 발생했고, 이로 인해 오류처럼 보이는 블로킹 현상이 나타났습니다. 이미지 용량을 최적화한 결과, rapid flip 상황에서도 지연 없이 자연스럽고 부드러운 애니메이션이 동작하도록 개선되었습니다.
+
+## LightHouse
+
+Google Lighthouse 기준으로 전반적인 품질 최적화를 진행했습니다.
+
+- Desktop
+  |Performance|Accessibility|Best Practice|SEO|
+  |---|---|---|---|
+  |🟢 100|🟢 100|🟠 77|🟢 100|
+
+- Mobile
+  |Performance|Accessibility|Best Practice|SEO|
+  |---|---|---|---|
+  |🟢 96|🟢 100|🟠 73|🟢 100|
+
+- Performance  
+   Three.js 사용 환경에서도 lazy loading 및 렌더링 최적화, fallback 이미지를 통해 높은 점수를 확보했습니다.
+- Accessibility  
+   aria 속성 및 semantic 구조 개선으로 스크린 리더에 대응을 하고 색상 대비에 맞춰 컴포넌트 요소 색상 변경을 통해 높은 점수를 확보했습니다.
+- Best Practice  
+   Naver 지도 SDK 의존성 문제를 제외한 모든 항목을 해결했습니다.  
+  지도 SDK에서 발생하는 Third-party cookie 이슈는 구조적으로 해결 불가하다고 판단했습니다.
+- SEO  
+  heading hierarchy 정규화
+  Open Graph 및 메타 태그 최적화를 진행하여 SEO 점수를 확보했습니다.
+
+## Accessibility
+
+단순 Lighthouse 점수 확보가 아닌, 실제 사용자 환경(스크린 리더, 키보드 네비게이션)을 기준으로 접근성을 개선했습니다.
+
+적용 항목은 다음과 같습니다.
+
+- aria 속성 체계 적용 - aria-label, aria-current, aria-live, aria-atomic, aria-controls, aria-expanded, aria-hidden
+- 키보드 접근성 강화
+  - tabIndex 기반 포커스 이동 설계
+  - focus outline 명확화로 현재 위치 시각적 표시
+- 스크린 리더 보조 텍스트 처리
+  - sr-only 클래스 활용
+  - 예: `1/8` -> "현재 페이지 1, 전체 페이지 8"로 해석 가능하도록 개선
+
+## Storybook
+
+컴포넌트 단위 문서화 및 테스트 환경 구축을 위해 Storybook 라이브러리를 도입하여 문서화를 진행했습니다.
+
+기존에는 개발 서버 실행 후 Chrome의 DevTools에서 수동으로 확인을 하고 상태 재현 비용이 높은 문제가 있었습니다.
+
+개선 사항:
+
+- props 기반 동적 UI 시뮬레이션 가능
+- 컴포넌트 상태별 시각적 검증 지원
+- 다양한 해상도 환경을 UI에서 즉시 전환 가능
+
+컴포넌트 단위 테스트 및 검증 속도를 향상할 수 있었습니다.
+
+## Observability
+
+사용자 행동 데이터 기반 개선을 위해 Google Analytics와 Google Search Console을 도입했습니다.
+
+유입 경로, 사용자 행동 패턴, 페이지별 이탈률 및 유지율 측정을 통해 데이터 기반의 웹 페이지 개선을 실시할 수 있는 환경을 구축했습니다.
+
+## 지도 안정성
+
+Naver 지도 API가 오류가 발생할 경우 사용자들의 경험이 낮아질 것을 대비하여 Naver 지도 API에서 오류 발생시 Open Street API로 fallback 되도록 구현하여 지도 기능의 가용성을 확보했습니다.
+
+## 테스트 커버리지 향상
+
+테스트 커버리지를 최대한 커버할 수 있도록 하여 리팩토링 시 비용을 절감했습니다.
+
+- Statements (% Stmts): 🟢 86.71%  
+  실행된 코드 줄 비율
+  - 기준: 실행 가능한 모든 코드 라인
+  - 의미: 코드가 실제로 한 번이라도 실행됐는가
+- Branch (% Branch): 🟠 78.58%  
+  분기(조건)의 모든 경우에 대한 테스트
+  - 기준: 조건문의 모든 경로
+  - 핵심: true / false 각각 실행됐는가
+- Functions (% Funcs): 🟢 88.5%  
+  정의된 함수가 호출됐는지
+  - 기준: 함수 단위
+  - 핵심: 함수가 테스트에서 한 번이라도 실행됐는가
+- Lines (% Lines): 🟢 87.83%  
+  실제로 실행된 라인 기준 커버리지
+  - 기준: Statements와 유사하지만 "라인 기준"
+  - 주의: statement가 한 줄에 있을 경우 Lines가 더 낮거나 높을 수 있음
