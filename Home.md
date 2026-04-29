@@ -40,7 +40,7 @@ transition:all 0.2s ease;
 
 스크롤 방향에 따라 Header를 동적으로 노출/숨김 처리하여, 콘텐츠 집중도를 유지하면서도 탐색 접근성을 확보했습니다.
 
-<img width="2539" height="75" alt="image" src="https://github.com/user-attachments/assets/8f7103f2-8f61-4264-a338-95a49981486a" />
+<img width="896" height="26" alt="583584622-8f7103f2-8f61-4264-a338-95a49981486a" src="https://github.com/user-attachments/assets/65955cb1-9d44-4eb4-b5a6-03e878419556" />
 
 ### Hero
 
@@ -49,7 +49,7 @@ Three.js 기반 3D 배경을 구현하여 브랜드 키워드인 **\'유연함\'
 
 디바이스 성능을 고려하여 프레임, 해상도, Geometry 수를 제어해 렌더링 비용을 최적화했습니다.
 
-<img width="2539" height="1270" alt="image" src="https://github.com/user-attachments/assets/ddbe2b20-baa9-47ed-86f8-d98ebac9e975" />
+<img width="896" height="448" alt="583584893-ddbe2b20-baa9-47ed-86f8-d98ebac9e975" src="https://github.com/user-attachments/assets/8291be31-141a-4032-84ad-063f1bc2651d" />
 
 ### Vision
 
@@ -59,7 +59,7 @@ AI 기반 이미지 생성과 키워드 구조화를 통해
 사전 제공 자료가 없는 상황에서 기업 분석을 기반으로 콘텐츠를 직접 설계했으며,
 스크롤 기반 Fade In 인터랙션을 적용해 정보 전달 흐름과 사용자 경험을 개선했습니다.
 
-<img width="1278" height="1040" alt="image" src="https://github.com/user-attachments/assets/9106cf26-d5b3-4658-8990-caac0905421a" />
+<img width="896" height="729" alt="583585259-9106cf26-d5b3-4658-8990-caac0905421a" src="https://github.com/user-attachments/assets/f1eefe8e-a7f6-4cf4-9235-a5268f7e29b6" />
 
 ### History
 
@@ -72,7 +72,7 @@ AI 기반 이미지 생성과 키워드 구조화를 통해
 Flip, Rapid Flip, 네비게이션 기능을 포함합니다.
 애니메이션 동기화를 위해 flushSync를 사용했습니다.
 
-<img width="2241" height="1109" alt="image" src="https://github.com/user-attachments/assets/b3885726-5d0f-4ea5-9d7d-f56a7d25b9ad" />
+<img width="896" height="443" alt="583585536-b3885726-5d0f-4ea5-9d7d-f56a7d25b9ad" src="https://github.com/user-attachments/assets/f74c47a1-60ed-49c9-bcf2-f07fd847e6b2" />
 
 ### Award
 
@@ -82,7 +82,7 @@ Grid 기반 레이아웃 + 반응형 페이지네이션을 적용하여
 기존 특허증 디자인과의 이질감을 해소하기 위해 카드 UI로 재구성하고,
 Hover 인터랙션을 통해 가독성과 탐색성을 개선했습니다.
 
-<img width="2243" height="1113" alt="image" src="https://github.com/user-attachments/assets/20d7069d-7b4c-49e1-afce-d588671997d7" />
+<img width="896" height="445" alt="583585635-20d7069d-7b4c-49e1-afce-d588671997d7" src="https://github.com/user-attachments/assets/b2ee4c6b-494a-4e78-b522-06e170f94606" />
 
 ### Patent
 
@@ -91,32 +91,28 @@ Hover 인터랙션을 통해 가독성과 탐색성을 개선했습니다.
 
 카드 UI 구조와 Hover 인터랙션을 적용해 정보 전달력과 시각적 통일성을 동시에 확보했습니다.
 
-<img width="2243" height="1111" alt="image" src="https://github.com/user-attachments/assets/ba844a7c-27b2-4dbd-af2a-efc1256729e3" />
+<img width="896" height="444" alt="583585753-ba844a7c-27b2-4dbd-af2a-efc1256729e3" src="https://github.com/user-attachments/assets/dbadcf98-0aa5-415d-81b3-4b2aaa06412b" />
 
 ### Location
-
 Naver Map API + Open Street Map Fallback 구조로  
 외부 API 장애 상황까지 고려한 **이중화 설계**를 적용했습니다.
 
 Map Marker와 Info Window를 통해 위치 정보를 명확히 제공하며, API 장애 시에 Open Street API로 전환하여 서비스가 유지되도록 안정성을 확보했습니다.
 
-<img width="2540" height="1078" alt="image" src="https://github.com/user-attachments/assets/850863ad-8cd7-463d-9770-e2502be46df0" />
+<img width="896" height="380" alt="583588597-850863ad-8cd7-463d-9770-e2502be46df0" src="https://github.com/user-attachments/assets/6e2a69c1-f1eb-4125-9d90-a05382ed7644" />
 
 ### Footer
-
 브랜드 컬러를 기반으로 한 **정보 신뢰 영역**을 구현했습니다.
 
 전화번호 및 팩스에 링크를 적용해 모바일 환경에서 즉시 액션이 가능하도록 접근성을 개선했습니다.
 
-<img width="2244" height="304" alt="image" src="https://github.com/user-attachments/assets/fd4350d4-c62f-48ad-9f63-902e3d749521" />
+<img width="896" height="121" alt="583585803-fd4350d4-c62f-48ad-9f63-902e3d749521" src="https://github.com/user-attachments/assets/8f964d83-7966-48b7-893e-6d0db6f0cdde" />
 
 ### Privacy Policy
-
 Google Analytics 적용을 위한 법적 요구사항을 충족하며  
 **실서비스 기준 컴플라이언스 대응**을 반영했습니다.
 
-<img width="2243" height="1111" alt="image" src="https://github.com/user-attachments/assets/c35f20bf-d47c-4ad7-91f9-336178cb89ad" />
-
+<img width="896" height="444" alt="583585877-c35f20bf-d47c-4ad7-91f9-336178cb89ad" src="https://github.com/user-attachments/assets/8842d204-c561-4a31-8034-6e2fddcc8ce8" />
 
 ## 🫂 TEAM
 
