@@ -94,6 +94,7 @@ Hover 인터랙션을 통해 가독성과 탐색성을 개선했습니다.
 <img width="896" height="444" alt="583585753-ba844a7c-27b2-4dbd-af2a-efc1256729e3" src="https://github.com/user-attachments/assets/dbadcf98-0aa5-415d-81b3-4b2aaa06412b" />
 
 ### Location
+
 Naver Map API + Open Street Map Fallback 구조로  
 외부 API 장애 상황까지 고려한 **이중화 설계**를 적용했습니다.
 
@@ -102,6 +103,7 @@ Map Marker와 Info Window를 통해 위치 정보를 명확히 제공하며, API
 <img width="896" height="380" alt="583588597-850863ad-8cd7-463d-9770-e2502be46df0" src="https://github.com/user-attachments/assets/6e2a69c1-f1eb-4125-9d90-a05382ed7644" />
 
 ### Footer
+
 브랜드 컬러를 기반으로 한 **정보 신뢰 영역**을 구현했습니다.
 
 전화번호 및 팩스에 링크를 적용해 모바일 환경에서 즉시 액션이 가능하도록 접근성을 개선했습니다.
@@ -109,6 +111,7 @@ Map Marker와 Info Window를 통해 위치 정보를 명확히 제공하며, API
 <img width="896" height="121" alt="583585803-fd4350d4-c62f-48ad-9f63-902e3d749521" src="https://github.com/user-attachments/assets/8f964d83-7966-48b7-893e-6d0db6f0cdde" />
 
 ### Privacy Policy
+
 Google Analytics 적용을 위한 법적 요구사항을 충족하며  
 **실서비스 기준 컴플라이언스 대응**을 반영했습니다.
 
@@ -116,10 +119,14 @@ Google Analytics 적용을 위한 법적 요구사항을 충족하며
 
 ## 🫂 TEAM
 
+<div align="center">
+
 | Frontend                   | Frontend ⭐ Lead         |
 | -------------------------- | ------------------------ |
 | ![박경민][gyeongmin]       | ![조민석][minseok]       |
 | [박경민][gyeongmin-github] | [조민석][minseok-github] |
+
+</div>
 
 ### Domain Owner
 
