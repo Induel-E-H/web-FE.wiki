@@ -20,6 +20,8 @@ PostCSS + Autoprefixer 대비 설정 복잡도가 낮고, Rust 기반으로 동�
 
 개발자는 최신 표준 중심으로 작성하고 호환성은 빌드 단계에서 라이브러리를 통해 해결하는 구조를 확보했다.
 
+<img width="896" height="448" alt="image" src="https://github.com/user-attachments/assets/0e81a49d-5f6c-40d7-906a-7e54e880c469" />
+
 ## Zustand
 
 도메인 간 상태 공유 구조 단순화를 위해 **Zustand**를 도입했다.
@@ -30,6 +32,9 @@ Props Drilling, Context 남용으로 유지보수 비용 증가로 이어지며 
 
 경량 상태 관리 + 도메인 단위 확장성 확보를 동시에 달성했다.
 
+<img width="896" height="340" alt="image" src="https://github.com/user-attachments/assets/fd009aa1-bd9c-4d0e-a9dd-e8450b95b8a0" />
+
+
 ## Framer Motion
 
 애니메이션 관리 일원화를 위해 **Framer Motion**을 도입했다.
@@ -37,6 +42,8 @@ Props Drilling, Context 남용으로 유지보수 비용 증가로 이어지며 
 기존 CSS keyframes 기반 애니메이션은 스타일과 로직이 분리되어 추적이 어렵고, 상태 기반 인터렉션 처리에 한계가 존재한다.
 애니메이션을 TSX 코드 내부로 이동하여 UI 상태와 애니메이션 로직을 동일 레이어에서 관리할 수 있다.
 조건부 렌더링과 자연스럽게 결합하여 동적 인터렉션 구현을 단순화할 수 있다.
+
+<img width="896" height="414" alt="Location" src="https://github.com/user-attachments/assets/8a850c9c-73c3-4823-922b-7089d301f52a" />
 
 ## Three.js
 
