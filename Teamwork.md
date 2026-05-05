@@ -93,3 +93,6 @@
 - 테스트 코드 작성 과정에서 자연스럽게 타 도메인 로직 이해
 - 장애 발생 시 특정 인력 의존도 감소
 - 협업 시 커뮤니케이션 비용 감소
+
+<img width="896" height="192" alt="제목 없음" src="https://github.com/user-attachments/assets/ac816cb9-7200-492f-b354-62e4bc050ba8" />
+<img width="896" height="199" alt="제목 없음2" src="https://github.com/user-attachments/assets/4ed76266-7832-4a23-934e-d282832990ec" />
