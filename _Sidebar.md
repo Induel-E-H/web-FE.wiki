@@ -14,7 +14,7 @@
 
 <h1>팀 협업</h1>
 <ul>
+    <li><a href="https://github.com/Induel-E-H/web-FE/wiki/Teamwork">🤲 팀 협업 문화</a></li>
     <li><a href="https://github.com/Induel-E-H/web-FE/wiki/AI">🤖 AI 활용</a></li>
-    <li><a href="https://github.com/Induel-E-H/web-FE/wiki/PR">✍️ 코드 리뷰</a></li>
     <li><a href="https://github.com/Induel-E-H/web-FE/wiki/Review">👋 팀원 후기</a></li>
 </ul>
