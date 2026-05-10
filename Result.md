@@ -86,6 +86,8 @@ Wave Tube 렌더링 로직에서 디바이스 성능에 따라 Geometry 복잡�
 
 - Framer Motion 및 고성능 애니메이션은 Chrome 90+ 기준으로 동작 보장
 
+<img width="896" height="584" alt="image" src="https://github.com/user-attachments/assets/bd2baedb-afa3-4acf-b9db-a425c595fdf0" />
+
 ## LightHouse
 
 Google Lighthouse 기준으로 전반적인 품질 최적화를 진행했습니다.
