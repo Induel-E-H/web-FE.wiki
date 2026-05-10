@@ -14,6 +14,7 @@ Three.js 특성상 렌더링 비용이 높고 번들 사이즈가 크기 때문�
 - Three.js 렌더링 결과를 기반으로 정적 배경 이미지(프리렌더링 결과)를 별도로 제공
 - 초기에는 해당 이미지를 fallback으로 표시
 - Three.js 코드를 lazy loading하여 자연스럽게 대체
+- WebGL2 미지원 배경 이미지 fallback으로 전환
 
 이를 통해 저사양 환경에서도 UX 단절 없이 점진적 렌더링을 구현했습니다.
 
@@ -54,14 +55,36 @@ Wave Tube 렌더링 로직에서 디바이스 성능에 따라 Geometry 복잡�
 - Webp 포맷으로 일괄 변환
 - 불필요한 이미지(흔들림, 중복 등) 제거
 - 용도 기반 용량 정책 적용
-  - 썸네일: 200KB 이하
-  - 디테일 이미지: 400KB 이하
+  - 썸네일: 100KB 이하
+  - 디테일 이미지: 200KB 이하
 
 클라이언트로 전달 받은 이미지 중 화질 저하 및 초점이 안 맞는 이미지를 직접 검수하여 제거하여 클라이언트의 만족도를 향상시켰습니다.
 
 이미지 용량이 과도하여 History 위젯의 책 컴포넌트에서 Flip 애니메이션 수행 시 렌더링 지연이 발생했고, 이로 인해 오류처럼 보이는 블로킹 현상이 나타났습니다. 이미지 용량을 최적화한 결과, rapid flip 상황에서도 지연 없이 자연스럽고 부드러운 애니메이션이 동작하도록 개선되었습니다.
 
 <img width="896" height="610" alt="network" src="https://github.com/user-attachments/assets/2462cba6-f88f-406c-af4a-c4f2330d3551" />
+
+## Compatibility
+
+브라우저 호환성을 위해 최소 지원 기준 + 기능별 fallback 전략으로 분리하여 안정성을 확보했습니다.
+
+### 지원 브라우저 스펙
+
+- Chrome 90+
+- Safari 15+
+- Firefox 90+
+- Edge 90+
+  위 기준 미만 브라우저는 기능 제공 대상에서 제외하고 `/unsupported-browser`로 라우팅 처리합니다.
+
+### WebGL 및 그래픽 호환성
+
+- WebGL 컨텍스트 생성 실패 시 createRenderer 단계에서 null 반환
+- Three.js Hero Background는 CSS fallback 배경으로 대체 렌더링
+- WebGL2 미지원 환경에서는 프리렌더 이미지 기반 정적 배경으로 전환
+
+### 애니메이션 호환성
+
+- Framer Motion 및 고성능 애니메이션은 Chrome 90+ 기준으로 동작 보장
 
 ## LightHouse
 
@@ -70,12 +93,12 @@ Google Lighthouse 기준으로 전반적인 품질 최적화를 진행했습니�
 - Desktop
   |Performance|Accessibility|Best Practice|SEO|
   |---|---|---|---|
-  |🟢 100|🟢 100|🟠 77|🟢 100|
+  |🟢 99|🟢 100|🟠 77|🟢 100|
 
 - Mobile
   |Performance|Accessibility|Best Practice|SEO|
   |---|---|---|---|
-  |🟢 96|🟢 100|🟠 73|🟢 100|
+  |🟢 90|🟢 100|🟠 73|🟢 100|
 
 - Performance  
    Three.js 사용 환경에서도 lazy loading 및 렌더링 최적화, fallback 이미지를 통해 높은 점수를 확보했습니다.
@@ -128,6 +151,27 @@ Google Lighthouse 기준으로 전반적인 품질 최적화를 진행했습니�
 
 유입 경로, 사용자 행동 패턴, 페이지별 이탈률 및 유지율 측정을 통해 데이터 기반의 웹 페이지 개선을 실시할 수 있는 환경을 구축했습니다.
 
+- `react-ga4` 도입
+- GA 초기화 및 이벤트 전송 책임을 라이브러리로 위임
+- SPA 라우팅 대응 구조 구축
+- 브라우저 버전 미달로 인한 웹 페이지 접근 불가 비율 측정
+- 이벤트를 통한 웹 페이지 사용자 행동 패턴 분석
+
+  | 이벤트명                     | 설명                  |
+  | ---------------------------- | --------------------- |
+  | nav_logo_click               | 로고 클릭             |
+  | nav_menu_click               | 네비게이션 메뉴 이동  |
+  | award_year_filter            | 연도 필터             |
+  | award_card_open              | 어워드 상세           |
+  | patent_card_open             | 특허 상세             |
+  | history_cover_open           | 히스토리 표지 클릭    |
+  | history_page_turn            | 페이지 전환           |
+  | history_category_change      | 카테고리 변경         |
+  | history_artwork_gallery_open | 작품 갤러리           |
+  | map_load_success             | 지도 로드 성공        |
+  | map_load_failure             | 지도 로드 실패        |
+  | privacy_policy_click         | 개인정보처리방침 이동 |
+
 <img width="896" height="396" alt="analytics" src="https://github.com/user-attachments/assets/60e7a5f9-c3d9-4e43-9c2e-68f3d2c3fa1f" />
 <img width="896" height="387" alt="search" src="https://github.com/user-attachments/assets/ead35a25-a77a-4109-8a74-1784a28cfda7" />
 
@@ -138,24 +182,23 @@ Naver 지도 API가 오류가 발생할 경우 사용자들의 경험이 낮아�
 <img width="896" height="571" alt="open street map" src="https://github.com/user-attachments/assets/3a5c8b25-b14f-4b8a-824e-14f4bb8ebc11" />
 <img width="896" height="569" alt="naver map" src="https://github.com/user-attachments/assets/1bf8c8a5-58b6-47d5-915d-2fdd4554b272" />
 
-
 ## 테스트 커버리지 향상
 
 테스트 커버리지를 최대한 커버할 수 있도록 하여 리팩토링 시 비용을 절감했습니다.
 
-- Statements (% Stmts): 🟢 86.71%  
+- Statements (% Stmts): 🟢 99.52%  
   실행된 코드 줄 비율
   - 기준: 실행 가능한 모든 코드 라인
   - 의미: 코드가 실제로 한 번이라도 실행됐는가
-- Branch (% Branch): 🟠 78.58%  
+- Branch (% Branch): 🟢 98.93%  
   분기(조건)의 모든 경우에 대한 테스트
   - 기준: 조건문의 모든 경로
   - 핵심: true / false 각각 실행됐는가
-- Functions (% Funcs): 🟢 88.5%  
+- Functions (% Funcs): 🟢 98.64%  
   정의된 함수가 호출됐는지
   - 기준: 함수 단위
   - 핵심: 함수가 테스트에서 한 번이라도 실행됐는가
-- Lines (% Lines): 🟢 87.83%  
+- Lines (% Lines): 🟢 99.61%  
   실제로 실행된 라인 기준 커버리지
   - 기준: Statements와 유사하지만 "라인 기준"
   - 주의: statement가 한 줄에 있을 경우 Lines가 더 낮거나 높을 수 있음
