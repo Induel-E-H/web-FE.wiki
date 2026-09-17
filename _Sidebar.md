@@ -3,6 +3,7 @@
     <li><a href="https://github.com/Induel-E-H/web-FE/wiki/Skill">🔧 기술 근거</a></li>
     <li><a href="https://github.com/Induel-E-H/web-FE/wiki/Result">📈 결과</a></li>
     <li><a href="https://github.com/Induel-E-H/web-FE/wiki/Convention">🤝 컨벤션</a></li>
+    <li><a href="https://github.com/Induel-E-H/web-FE/wiki/Architecture">🏗️ 시스템 아키텍처 다이어그램</a></li>
 </ul>
 
 <h1>CI/CD</h1>
