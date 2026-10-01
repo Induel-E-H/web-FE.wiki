@@ -7,7 +7,8 @@ Github Actions 기반으로 PR 단위로 `테스트 실행 -> 결과 수집 -> �
 
 ### 실행 트리거
 
-- `develop` 브랜치 대상 Pull Request 생성/업데이트
+- `develop`·`main` 브랜치 대상 Pull Request 생성/업데이트
+  - 테스트와 관련 없는 파일만 바뀐 PR은 `paths-filter`로 판단해 실행을 건너뛰고, 코멘트에 건너뜀으로 표시
 - 수동 실행(`workflow_dispatch`)
 - dependabot PR 포함 (라이브러리 업데이트에 따른 버그 제거)
 

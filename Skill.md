@@ -8,6 +8,8 @@ UI 구성 요소가 단순 정적 구조가 아닌 상태 기반 인터랙션 �
 빌드 도구로는 Vite를 선택했다. Vite는 개발 환경에서 번들링 없이 ESM 기반으로 동작하여 초기 구동 속도와 변경 반영 속도가 빠르며, 프로덕션 빌드 시에는 Rollup을 활용해 최적화된 번들링을 제공한다.  
 또한, Vite는 React와 Typescript를 기본적으로 지원하여 설정이 간편하고, 개발 경험을 향상시킬 수 있기 때문에 Vite를 선택했다.
 
+이후 빌드 속도를 높이기 위해 Rust 기반 번들러 Rolldown을 사용하는 `rolldown-vite`로 전환했고, React Compiler(`babel-plugin-react-compiler`)를 적용해 `useMemo`·`useCallback` 같은 수동 메모이제이션 없이도 렌더링 최적화가 자동으로 적용되도록 했다.
+
 <img width="333" height="231" alt="image" src="https://github.com/user-attachments/assets/44c97979-160a-45c4-bdc5-cecf5a7531fd" />
 
 ## Lightning CSS
@@ -51,7 +53,20 @@ Props Drilling, Context 남용으로 유지보수 비용 증가로 이어지며 
 Three.js는 WebGL을 추상화하여 3D 그래픽스를 쉽게 구현할 수 있게 해주는 라이브러리로, 복잡한 3D 효과와 애니메이션을 효율적으로 구현할 수 있다.  
 또한, Three.js는 활발한 커뮤니티와 풍부한 예제, 다양한 기능을 제공하여 개발자가 원하는 시각적 효과를 쉽게 구현할 수 있기 때문에 Three.js를 선택했다.
 
+> [!NOTE]
+> Three.js로 모델링한 물결 배경은 이후 60fps 21초 무한 루프 영상으로 사전 렌더링하여 대체했고, 런타임 의존성에서는 제거했다.
+> 모바일에서 Three.js 청크 로드와 셰이더 컴파일 동안 배경이 비어 보이는 문제를 해결하기 위해서였다. 자세한 내용은 [📈 결과 - Hero 배경 최적화](https://github.com/Induel-E-H/web-FE/wiki/Result#hero-배경-최적화)를 참고한다.
+
 <img width="896" height="448" alt="583584893-ddbe2b20-baa9-47ed-86f8-d98ebac9e975" src="https://github.com/user-attachments/assets/8291be31-141a-4032-84ad-063f1bc2651d" />
+
+## @gullabs/react-flipbook
+
+History 위젯의 "책처럼 보여달라"는 요구사항을 위해 페이지 넘김 엔진으로 **@gullabs/react-flipbook**을 사용했다.
+
+하드커버, 드래그로 모서리를 접어 넘기기, 넘김 진행 상태 이벤트 등 실제 책에 가까운 동작을 제공하면서도 React 컴포넌트로 사용할 수 있다.
+엔진이 제공하지 않는 연속 넘김, 먼 장 이동 시 가운데 건너뛰기, 종이 두께, 태블릿·모바일의 한 쪽씩 넘기는 보기는 엔진 이벤트 위에 직접 구현했다.
+
+모서리를 조금 접었을 때 뒤 페이지가 보이지 않는 엔진 버그는 라이브러리 수정을 기다리지 않고 `patch-package`로 직접 패치해 저장소에서 관리한다.
 
 ## Vitest
 
@@ -97,7 +112,7 @@ Prettier는 코드 포맷터로, 일관된 코드 스타일을 자동으로 적�
 
 ## Mise
 
-Mise는 프로젝트별로 Node 버전을 설정할 수 있게 해주는 도구로, 프로젝트 루트에 .node-version 파일을 생성하여 원하는 Node 버전을 지정할 수 있다. 이를 통해 팀원들이 프로젝트에서 일관된 Node 버전을 사용하도록 강제할 수 있기 때문에 Mise를 사용하기로 결정했다.
+Mise는 프로젝트별로 Node 버전을 설정할 수 있게 해주는 도구로, 프로젝트 루트의 `mise.toml` 파일에 원하는 Node 버전을 지정할 수 있다. 이를 통해 팀원들이 프로젝트에서 일관된 Node 버전을 사용하도록 강제할 수 있기 때문에 Mise를 사용하기로 결정했다.
 
 프로젝트를 여러 개 동시에 진행하는 팀원의 경우 Node 버전이 프로젝트마다 다를 수 있기 때문에 실수로 다른 프로젝트의 Node 버전을 사용한 상태로 작업해야 하는 프로젝트 진입 후 npm install을 했을 경우 의존성 문제가 발생할 수 있다.  
 Mise를 사용하여 프로젝트별로 Node 버전을 설정하면 이러한 문제를 방지할 수 있기 때문에 Mise를 사용하기로 결정했다.

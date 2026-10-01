@@ -7,9 +7,14 @@ Github Actions 기반으로 PR 단위에서 `성능 측정 -> 결과 수집 -> �
 
 ### 실행 트리거
 
-- `develop` 브랜치 대상 Pull Request 생성/업데이트
+- `develop`·`main` 브랜치 대상 Pull Request 생성/업데이트
+  - `src/`, `package.json`, `package-lock.json`, `vite.config.ts`, `.lighthouserc.*.cjs`가 바뀐 경우에만 실행
 - 수동 실행(`workflow_dispatch`)
 - dependabot PR 제외
+
+> [!NOTE]
+> CI 측정은 같은 조건에서 변경 전후를 비교하는 **성능 회귀 감지**용입니다.
+> CDN·압축·외부 스크립트가 포함된 실제 성능 수치는 배포된 사이트에서 별도로 측정합니다.
 
 ### 실행 파이프라인
 

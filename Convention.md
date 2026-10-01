@@ -37,6 +37,10 @@ Github Flow 구조에서는 기능 브랜치가 `main`에 직접 병합되며 �
    - ex) `refactor/map`
 4. 문서: `docs/{document}`
    - ex) `docs/readme`
+5. 설정·도구·테스트 보강: `chore/{scope}`
+   - ex) `chore/test-coverage`
+6. 배포 후 긴급 수정: `hotfix/{issue}`
+   - `main`에 직접 PR할 수 있는 유일한 작업 브랜치
 
 ## 🗒️ Release Note 작성
 
@@ -81,6 +85,10 @@ Github Flow 구조에서는 기능 브랜치가 `main`에 직접 병합되며 �
   - Require status checks to pass: 테스트, 빌드 등 CI 통과 시에만 merge 가능(`vitest 컴포넌트 테스트 필수`)
   - Block force pushes: 강제 push (`--force`) 금지
 
+- Branch Guard (GitHub Actions)
+  - `main` 대상 PR은 `develop` 또는 `hotfix/*` 브랜치에서 온 경우만 허용
+  - 기능 브랜치가 실수로 `main`에 병합되어 불필요한 배포가 발생하는 것을 방지
+
 ## ✏️ 커밋 컨벤션
 
 | 접두사      | 설명                   | 예시                                 |
@@ -93,3 +101,11 @@ Github Flow 구조에서는 기능 브랜치가 `main`에 직접 병합되며 �
 | ✅ test     | 테스트 관련            | ✅ test: hero 테스트 작성            |
 | ⚙️ chore    | 셋팅 관련              | ⚙️ chore: AI 명령어 추가             |
 | 🧹 clean    | 코드 정리              | 🧹 clean: import 코드 정리           |
+
+> [!NOTE]
+> `npm run commit`(Commitizen)으로 접두사를 선택해 작성할 수 있으며, commitlint가 커밋 시점에 규칙을 검사합니다.
+>
+> - 제목은 100자 이하, 본문은 한 줄 100자 이하
+> - 제목은 대문자로 시작할 수 없음 (예: `README 갱신` 대신 `프로젝트 구조에 맞게 README 갱신`)
+>
+> Husky + lint-staged가 커밋 전에 변경된 파일에 Prettier를 자동 적용합니다.
