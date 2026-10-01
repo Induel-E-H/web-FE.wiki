@@ -36,7 +36,6 @@ Props Drilling, Context 남용으로 유지보수 비용 증가로 이어지며 
 
 <img width="896" height="340" alt="image" src="https://github.com/user-attachments/assets/fd009aa1-bd9c-4d0e-a9dd-e8450b95b8a0" />
 
-
 ## Framer Motion
 
 애니메이션 관리 일원화를 위해 **Framer Motion**을 도입했다.
@@ -45,7 +44,7 @@ Props Drilling, Context 남용으로 유지보수 비용 증가로 이어지며 
 애니메이션을 TSX 코드 내부로 이동하여 UI 상태와 애니메이션 로직을 동일 레이어에서 관리할 수 있다.
 조건부 렌더링과 자연스럽게 결합하여 동적 인터렉션 구현을 단순화할 수 있다.
 
-<img width="896" height="414" alt="Location" src="https://github.com/user-attachments/assets/8a850c9c-73c3-4823-922b-7089d301f52a" />
+<img width="896" alt="after" src="https://github.com/user-attachments/assets/0cf17026-e4a3-414c-9698-4b795eaf0ee6" />
 
 ## Three.js
 
@@ -57,7 +56,7 @@ Three.js는 WebGL을 추상화하여 3D 그래픽스를 쉽게 구현할 수 있
 > Three.js로 모델링한 물결 배경은 이후 60fps 21초 무한 루프 영상으로 사전 렌더링하여 대체했고, 런타임 의존성에서는 제거했다.
 > 모바일에서 Three.js 청크 로드와 셰이더 컴파일 동안 배경이 비어 보이는 문제를 해결하기 위해서였다. 자세한 내용은 [📈 결과 - Hero 배경 최적화](https://github.com/Induel-E-H/web-FE/wiki/Result#hero-배경-최적화)를 참고한다.
 
-<img width="896" height="448" alt="583584893-ddbe2b20-baa9-47ed-86f8-d98ebac9e975" src="https://github.com/user-attachments/assets/8291be31-141a-4032-84ad-063f1bc2651d" />
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/98028582-5275-4a5f-840c-d5fd587ec470" />
 
 ## @gullabs/react-flipbook
 
@@ -79,7 +78,7 @@ History 위젯의 "책처럼 보여달라"는 요구사항을 위해 페이지 �
 
 또한, 요구사항 명세서에 대한 내용을 미리 테스트로 만들어두면 개발 과정에서 요구사항을 빠뜨리지 않고 구현할 수 있기 때문에 테스트 코드를 작성하는 것이 중요하다고 생각한다. 따라서 Vitest를 사용하여 테스트 코드를 작성하기로 결정했다.
 
-<img width="795" height="238" alt="image" src="https://github.com/user-attachments/assets/93121c2f-76f4-4adc-bc00-712429917cff" />
+<img width="841" height="199" alt="image" src="https://github.com/user-attachments/assets/69c79ed8-46c9-4242-a89d-2332a484ecd2" />
 
 ## Google Lighthouse
 
