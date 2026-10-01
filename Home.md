@@ -41,7 +41,8 @@ transition:all 0.2s ease;
 스크롤 방향에 따라 Header를 동적으로 노출/숨김 처리하여, 콘텐츠 집중도를 유지하면서도 탐색 접근성을 확보했습니다.
 Hero 위에서는 투명 배경으로 전환하고, 다른 페이지에서 메뉴를 누르면 홈으로 돌아간 뒤 해당 섹션으로 이동합니다.
 
-<img width="896" height="26" alt="583584622-8f7103f2-8f61-4264-a338-95a49981486a" src="https://github.com/user-attachments/assets/65955cb1-9d44-4eb4-b5a6-03e878419556" />
+<img width="896" src="https://github.com/user-attachments/assets/640c00dc-b753-4f63-b493-84436d482e75" />
+<img width="896" src="https://github.com/user-attachments/assets/a3c1d15c-6a84-427d-b3f6-46a4515cf599" />
 
 ### Hero
 
@@ -58,7 +59,7 @@ Three.js로 물결 형태의 3D 배경을 모델링하여 브랜드 키워드인
 
 자세한 과정은 [📈 결과 - Hero 배경 최적화](https://github.com/Induel-E-H/web-FE/wiki/Result#hero-배경-최적화)에서 확인할 수 있습니다.
 
-<img width="896" height="448" alt="583584893-ddbe2b20-baa9-47ed-86f8-d98ebac9e975" src="https://github.com/user-attachments/assets/8291be31-141a-4032-84ad-063f1bc2651d" />
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/490fc7e6-c599-498a-ae30-da74ca052589" />
 
 ### Vision
 
@@ -68,7 +69,8 @@ AI 기반 이미지 생성과 키워드 구조화를 통해
 사전 제공 자료가 없는 상황에서 기업 분석을 기반으로 콘텐츠를 직접 설계했으며,
 스크롤 기반 Fade In 인터랙션을 적용해 정보 전달 흐름과 사용자 경험을 개선했습니다.
 
-<img width="896" height="729" alt="583585259-9106cf26-d5b3-4658-8990-caac0905421a" src="https://github.com/user-attachments/assets/f1eefe8e-a7f6-4cf4-9235-a5268f7e29b6" />
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/b47c68c8-6d34-4ffb-adc6-72a0c949f71d" />
+
 
 ### History
 
@@ -85,7 +87,7 @@ AI 기반 이미지 생성과 키워드 구조화를 통해
 - 멀리 있는 장은 빈 종이로 두어 이미지를 한꺼번에 받지 않도록 지연 렌더링
 - 책 넘김 엔진(`@gullabs/react-flipbook`)의 모서리 접힘 버그는 `patch-package`로 직접 패치
 
-<img width="896" height="443" alt="583585536-b3885726-5d0f-4ea5-9d7d-f56a7d25b9ad" src="https://github.com/user-attachments/assets/f74c47a1-60ed-49c9-bcf2-f07fd847e6b2" />
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/5f5d2cb8-f88a-4116-8b21-494e7a8486b8" />
 
 ### Award
 
@@ -99,7 +101,7 @@ Hover 인터랙션을 통해 가독성과 탐색성을 개선했습니다.
 - 총 수상 건수를 PC·태블릿은 필터 줄 오른쪽, 모바일은 제목 오른쪽에 표시
 - 수상 이미지 팝업은 이미지 비율에 맞춰 크기를 계산해 PC·모바일·가로 모드에서 여백 최소화
 
-<img width="896" height="445" alt="583585635-20d7069d-7b4c-49e1-afce-d588671997d7" src="https://github.com/user-attachments/assets/b2ee4c6b-494a-4e78-b522-06e170f94606" />
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/bdb21e41-21e8-4455-8235-715c3b7f29cc" />
 
 ### Patent
 
@@ -112,7 +114,7 @@ Hover 인터랙션을 통해 가독성과 탐색성을 개선했습니다.
 - 만료 특허는 번호·명칭·등록번호 목록으로 정리
 - 특허 영역이 화면에 들어오면 특허증 이미지를 미리 받아 팝업을 바로 열 수 있도록 처리
 
-<img width="896" height="444" alt="583585753-ba844a7c-27b2-4dbd-af2a-efc1256729e3" src="https://github.com/user-attachments/assets/dbadcf98-0aa5-415d-81b3-4b2aaa06412b" />
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/67d9bc22-63d5-43f5-9e8b-1b958c304dc4" />
 
 ### Location
 
@@ -125,7 +127,7 @@ Map Marker와 Info Window를 통해 위치 정보를 명확히 제공하며, API
 - API 키가 없거나, SDK 로드에 실패하거나, 인증에 실패하면 Open Street Map으로 전환
 - 도보·버스·지하철 안내, 전화 연결, 네이버 지도 길찾기 링크 제공
 
-<img width="896" height="380" alt="583588597-850863ad-8cd7-463d-9770-e2502be46df0" src="https://github.com/user-attachments/assets/6e2a69c1-f1eb-4125-9d90-a05382ed7644" />
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/ccbfd280-c3c0-4e8d-9e0e-f21fb6c8537f" />
 
 ### Footer
 
@@ -133,19 +135,21 @@ Map Marker와 Info Window를 통해 위치 정보를 명확히 제공하며, API
 
 대표 전화와 이메일에 링크를 적용해 모바일 환경에서 즉시 액션이 가능하도록 접근성을 개선했습니다.
 
-<img width="896" height="121" alt="583585803-fd4350d4-c62f-48ad-9f63-902e3d749521" src="https://github.com/user-attachments/assets/8f964d83-7966-48b7-893e-6d0db6f0cdde" />
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/907f2ccf-b1d4-4653-b7a7-75caee4633b3" />
 
 ### Privacy Policy
 
 Google Analytics 적용을 위한 법적 요구사항을 충족하며  
 **실서비스 기준 컴플라이언스 대응**을 반영했습니다.
 
-<img width="896" height="444" alt="583585877-c35f20bf-d47c-4ad7-91f9-336178cb89ad" src="https://github.com/user-attachments/assets/8842d204-c561-4a31-8034-6e2fddcc8ce8" />
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/7fee5518-924e-4153-9912-07965babf0ae" />
 
 ### 404 · Unsupported Browser
 
 - 존재하지 않는 주소는 홈으로 돌아가는 버튼이 있는 404 페이지로 안내
 - Chrome 79 이하 브라우저는 지원 버전과 Chrome 최신 버전 다운로드를 안내하는 전용 페이지로 분기
+
+<img width="896" alt="image" src="https://github.com/user-attachments/assets/403c0333-b233-4f88-bab1-39aeb0e62d21" />
 
 ## 📦 콘텐츠 · 디자인 작업
 
