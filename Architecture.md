@@ -94,3 +94,4 @@ class node_history_data,node_history_state,node_history_book toneMint
 class node_three_stack,node_browser_detection,node_analytics toneRose
 class node_vite,node_static_hosting,node_docker,node_ci toneIndigo
 ```
+<img width="7729" height="6301" alt="diagram" src="https://github.com/user-attachments/assets/5e888ab7-f1b6-4d21-b12c-88d56e63474a" />
