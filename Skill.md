@@ -44,7 +44,7 @@ Props Drilling, Context 남용으로 유지보수 비용 증가로 이어지며 
 애니메이션을 TSX 코드 내부로 이동하여 UI 상태와 애니메이션 로직을 동일 레이어에서 관리할 수 있다.
 조건부 렌더링과 자연스럽게 결합하여 동적 인터렉션 구현을 단순화할 수 있다.
 
-<img width="896" alt="after" src="https://github.com/user-attachments/assets/0cf17026-e4a3-414c-9698-4b795eaf0ee6" />
+<img width="896" alt="after" src="https://github.com/user-attachments/assets/e88e04e5-2222-4b2c-81b6-7712021b105c" />
 
 ## Three.js
 
