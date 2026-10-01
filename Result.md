@@ -39,8 +39,6 @@ Wave Tube 렌더링 로직에서는 디바이스 성능에 따라 Geometry 복�
   - 개별 Mesh가 아닌 Group 레벨에서 회전 처리
   - transform 연산 최소화 및 scene graph 비용 절감
 
-<img width="373" height="680" alt="image" src="https://github.com/user-attachments/assets/80492481-775c-4630-8d18-3ca1ee2f7344" />
-
 ### 2단계: 무한 루프 영상으로 전환
 
 실시간 렌더링을 최적화한 뒤에도 모바일에서는 Three.js 청크를 받고 셰이더를 컴파일하는 동안 배경이 비어 보이는 문제가 남았습니다.
@@ -59,6 +57,8 @@ Wave Tube 렌더링 로직에서는 디바이스 성능에 따라 Geometry 복�
 | poster (WebP) | 12KB  | 8KB    |
 
 같은 연출을 유지하면서 런타임 3D 렌더링이 사라져 초기 로딩과 기기 부담이 줄었고, WebGL 지원 여부에 따른 분기도 필요 없어졌습니다.
+
+<img width="371" height="675" alt="image" src="https://github.com/user-attachments/assets/e1ead9c5-07f1-433f-b939-ad8819166eca" />
 
 ## Image Optimization
 
@@ -184,7 +184,7 @@ Google Lighthouse 기준으로 전반적인 품질 최적화를 진행했습니�
 - 본문 바로가기(skip link) 제공
 - `prefers-reduced-motion` 설정 시 Hero·카드 애니메이션 축소
 
-<img width="449" height="613" alt="image" src="https://github.com/user-attachments/assets/efb00e7c-a053-4797-85d3-4219e6636318" />
+<img width="1105" height="219" alt="image" src="https://github.com/user-attachments/assets/2eedc7bb-04ec-4f6f-b53d-3c4eaffd1910" />
 
 ## Storybook
 
@@ -243,7 +243,12 @@ Naver 지도 API에 문제가 생기면 사용자 경험이 떨어질 것을 대
 - SDK 인증에 실패한 경우 (`navermap_authFailure` 콜백)
 - 지도 초기화 중 오류가 발생한 경우
 
+<br/>
+
+- Open Street Map
 <img width="896" height="571" alt="open street map" src="https://github.com/user-attachments/assets/3a5c8b25-b14f-4b8a-824e-14f4bb8ebc11" />
+
+- Naver Maps
 <img width="896" height="569" alt="naver map" src="https://github.com/user-attachments/assets/1bf8c8a5-58b6-47d5-915d-2fdd4554b272" />
 
 ## 유지보수성 개선
